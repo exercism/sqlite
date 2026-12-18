@@ -216,7 +216,7 @@ VALUES
   ),
   (
     '9eac93f3-627a-4c90-8653-6d0a0595bc6f',
-    'Unknown amino acids, not part of a codon, can''t translate',
+    'Unknown nucleotides, not part of a codon, can''t translate',
     'XYZ',
     NULL,
     'Invalid codon'

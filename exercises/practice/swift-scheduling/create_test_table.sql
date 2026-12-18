@@ -111,7 +111,7 @@ VALUES
   ),
   (
     '0d0b8f6a-1915-46f5-a630-1ff06af9da08',
-    '4M in the ninth month translates to the first workday of the fourth month of next year',
+    '4M in the eleventh month translates to the first workday of the fourth month of next year',
     '2019-11-18T15:15:00',
     '4M',
     '2020-04-01T08:00:00'

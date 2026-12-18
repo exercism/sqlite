@@ -50,7 +50,7 @@ VALUES
   ),
   (
     'd572bdba-c127-43ed-bdcd-6222ac83d9f7',
-    '6 level nesting',
+    '5 level nesting with multiple nested arrays',
     '[1,[2,[[3]],[4,[[5]]],6,7],8]',
     '[1,2,3,4,5,6,7,8]'
   ),
@@ -74,7 +74,7 @@ VALUES
   ),
   (
     'dc90a09c-5376-449c-a7b3-c2d20d540069',
-    '6 level nested array with null values',
+    '4 level nested array with null values',
     '[0,2,[[2,3],8,[[100]],null,[[null]]],-2]',
     '[0,2,2,3,8,100,-2]'
   ),

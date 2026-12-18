@@ -20,19 +20,19 @@ INSERT INTO
 VALUES
   (
     '0caa3eac-d2e3-4c29-8df8-b188bc8c9292',
-    'valid isbn',
+    'valid ISBN',
     '3-598-21508-8',
     True
   ),
   (
     '19f76b53-7c24-45f8-87b8-4604d0ccd248',
-    'invalid isbn check digit',
+    'invalid ISBN check digit',
     '3-598-21508-9',
     False
   ),
   (
     '4164bfee-fb0a-4a1c-9f70-64c6a1903dcd',
-    'valid isbn with a check digit of 10',
+    'valid ISBN with a check digit of 10',
     '3-598-21507-X',
     True
   ),
@@ -44,13 +44,13 @@ VALUES
   ),
   (
     '9416f4a5-fe01-4b61-a07b-eb75892ef562',
-    'invalid check digit in isbn is not treated as zero',
+    'invalid check digit in ISBN is not treated as zero',
     '4-598-21507-B',
     False
   ),
   (
     'c19ba0c4-014f-4dc3-a63f-ff9aefc9b5ec',
-    'invalid character in isbn is not treated as zero',
+    'invalid character in ISBN is not treated as zero',
     '3-598-P1581-X',
     False
   ),
@@ -74,37 +74,37 @@ VALUES
   ),
   (
     'f6294e61-7e79-46b3-977b-f48789a4945b',
-    'valid isbn without separating dashes',
+    'valid ISBN without separating dashes',
     '3598215088',
     True
   ),
   (
     '185ab99b-3a1b-45f3-aeec-b80d80b07f0b',
-    'isbn without separating dashes and X as check digit',
+    'ISBN without separating dashes and X as check digit',
     '359821507X',
     True
   ),
   (
     '7725a837-ec8e-4528-a92a-d981dd8cf3e2',
-    'isbn without check digit and dashes',
+    'ISBN without check digit and dashes',
     '359821507',
     False
   ),
   (
     '47e4dfba-9c20-46ed-9958-4d3190630bdf',
-    'too long isbn and no dashes',
+    'too long ISBN and no dashes',
     '3598215078X',
     False
   ),
   (
     '737f4e91-cbba-4175-95bf-ae630b41fb60',
-    'too short isbn',
+    'too short ISBN',
     '00',
     False
   ),
   (
     '5458a128-a9b6-4ff8-8afb-674e74567cef',
-    'isbn without check digit',
+    'ISBN without check digit',
     '3-598-21507',
     False
   ),
@@ -116,7 +116,7 @@ VALUES
   ),
   (
     '94610459-55ab-4c35-9b93-ff6ea1a8e562',
-    'empty isbn',
+    'empty ISBN',
     '',
     False
   ),
@@ -140,7 +140,7 @@ VALUES
   ),
   (
     'fb5e48d8-7c03-4bfb-a088-b101df16fdc3',
-    'input is too long but contains a valid isbn',
+    'input is too long but contains a valid ISBN',
     '98245726788',
     False
   );
