@@ -197,7 +197,7 @@ VALUES
   ),
   (
     '6380495a-8bc4-4cdb-a59f-5f0212dbed01',
-    'the second bonus rolls after a strike in the last frame cannot be a strike if the first one is not a strike',
+    'the second bonus roll after a strike in the last frame cannot be a strike if the first one is not a strike',
     '[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,10,6]',
     10,
     NULL,

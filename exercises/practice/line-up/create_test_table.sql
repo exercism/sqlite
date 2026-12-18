@@ -147,7 +147,7 @@ VALUES
   ),
   (
     '3f6c408c-4331-42b6-bb6c-3ad0823e568a',
-    'format non-exceptional ordinal numeral 72 ending in nd even though it is a multiple of 12',
+    'format exceptional ordinal numeral 72 ending in nd even though it is a multiple of 12',
     'Ugo',
     72,
     'Ugo, you are the 72nd customer we serve today. Thank you!'
@@ -161,7 +161,7 @@ VALUES
   ),
   (
     'b37c332d-7f68-40e3-8503-e43cbd67a0c4',
-    'format exceptional ordinal numeral 100',
+    'format non-exceptional ordinal numeral 100',
     'John',
     100,
     'John, you are the 100th customer we serve today. Thank you!'
