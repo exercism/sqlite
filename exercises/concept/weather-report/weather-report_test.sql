@@ -10,5 +10,5 @@
 .output
 
 -- Report results
-.shell bash ./report-results results.db
+.shell sh ./report-results results.db
 .shell rm -f ./results.db
