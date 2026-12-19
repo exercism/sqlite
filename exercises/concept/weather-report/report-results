@@ -1,11 +1,10 @@
-#!/usr/bin/env bash
+#!/usr/bin/env sh
 db_file=$1
-mapfile -t slugs < <(jq -r 'keys[]' test_data.json)
 
 # Generate result for each test
-for slug in "${slugs[@]}"; do
+for slug in $(jq -r 'keys[]' test_data.json); do
     actual=$(sqlite3 -json "$db_file" "SELECT * FROM ${slug};")
-    if [[ -z "$actual" ]]; then
+    if [ -z "$actual" ]; then
         actual="[]"
     fi
     jq -n --slurpfile test_data test_data.json --argjson got "${actual}" --arg slug "${slug}" -f test-result.jq
