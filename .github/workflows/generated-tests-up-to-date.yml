@@ -55,4 +55,5 @@ jobs:
 
             Please review and merge if everything looks good!
           branch: regenerate_tests
+          add-paths: exercises/**
           delete-branch: true
