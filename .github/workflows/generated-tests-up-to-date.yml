@@ -7,7 +7,7 @@ on:
     - cron: '0 0 7,21 * *'
 
 jobs:
-  check:
+  Update:
     if: github.repository_owner == 'exercism'
     runs-on: ubuntu-26.04
 
