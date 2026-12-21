@@ -1,4 +1,4 @@
-name: Check generated tests
+name: Update generated tests
 
 on:
   workflow_dispatch:
